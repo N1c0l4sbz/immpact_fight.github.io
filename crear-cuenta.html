@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- SEO Básico -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Crea tu cuenta en Impact Fight y accede a la tienda oficial de indumentaria y equipamiento de Taekwondo ITF y artes marciales.">
+    <meta name="keywords" content="Impact Fight, Crear Cuenta, Registro, Taekwondo, Nicolas Baez">
+    <meta name="author" content="Nicolas Baez">
+    
+    <title>Crear Cuenta - Impact Fight</title>
+
+    <!-- Vinculación con tu archivo CSS -->
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <!-- Cabecera principal -->
+    <header role="banner">
+        <div class="header-content">
+            <h1>Registro de Usuario</h1>
+            <p>Sumate a la comunidad de Impact Fight</p>
+        </div>
+    </header>
+
+    <!-- Menú de navegación principal -->
+    <nav role="navigation" aria-label="Navegación principal">
+        <a href="index.html">Inicio</a>
+        <a href="indumentaria.html">Indumentaria</a>
+        <a href="uniformes.html">Uniformes</a>
+        <a href="accesorios.html">Accesorios</a>
+        <a href="cursos.html">Cursos</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="curriculum.html">Instructor</a>
+        <a href="preguntas.html">FAQs</a>
+    </nav>
+
+    <!-- Contenido Principal envuelto en DIVs -->
+    <main class="container" role="main">
+
+        <!-- Formulario de Registro -->
+        <div class="card" style="max-width: 500px; margin: 0 auto;">
+            <h2 style="text-align: center;">Crear Cuenta</h2>
+            
+            <form action="login.html" method="POST" style="display: flex; flex-direction: column; gap: 15px; margin-top: 20px;">
+                
+                <div>
+                    <label for="nombre" style="font-weight: bold; display: block; margin-bottom: 5px;">Nombre Completo:</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Tu nombre y apellido" required 
+                           style="width: 100%; padding: 12px; border: 2px solid #ccc; border-radius: 5px; box-sizing: border-box;">
+                </div>
+
+                <div>
+                    <label for="email" style="font-weight: bold; display: block; margin-bottom: 5px;">Correo Electrónico:</label>
+                    <input type="email" id="email" name="email" placeholder="ejemplo@correo.com" required 
+                           style="width: 100%; padding: 12px; border: 2px solid #ccc; border-radius: 5px; box-sizing: border-box;">
+                </div>
+
+                <div>
+                    <label for="telefono" style="font-weight: bold; display: block; margin-bottom: 5px;">Teléfono de Contacto:</label>
+                    <input type="tel" id="telefono" name="telefono" placeholder="Ej: 3871234567" required 
+                           style="width: 100%; padding: 12px; border: 2px solid #ccc; border-radius: 5px; box-sizing: border-box;">
+                </div>
+
+                <div>
+                    <label for="password" style="font-weight: bold; display: block; margin-bottom: 5px;">Contraseña:</label>
+                    <input type="password" id="password" name="password" placeholder="Crea tu contraseña" required 
+                           style="width: 100%; padding: 12px; border: 2px solid #ccc; border-radius: 5px; box-sizing: border-box;">
+                </div>
+
+                <button type="submit" class="btn-comprar" style="padding: 12px; font-weight: bold; border: none; cursor: pointer; margin-top: 10px;">
+                    REGISTRARME
+                </button>
+
+            </form>
+
+            <div style="text-align: center; margin-top: 20px;">
+                <a href="login.html" style="color: #0056b3; font-weight: bold; text-decoration: underline;">
+                    Ya tengo cuenta (Iniciar Sesión)
+                </a>
+            </div>
+        </div>
+
+        <!-- Botón para regresar al menú -->
+        <div class="card" style="text-align: center; margin-top: 20px;">
+            <h3>¿Terminaste de mirar?</h3>
+            <a href="index.html" class="btn-comprar" style="display:inline-block; width:auto; padding:10px 25px; text-decoration:none;">VOLVER AL MENÚ</a>
+        </div>
+
+    </main>
+
+    <!-- Pie de página -->
+    <footer role="contentinfo">
+        <p><strong>NICOLAS BAEZ</strong></p>
+        <p><strong>2026</strong></p>
+    </footer>
+
+    <!-- JavaScript externo -->
+    <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- SEO Básico -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Preguntas frecuentes sobre productos, envíos y talles en Impact Fight.">
+    <meta name="keywords" content="Impact Fight, FAQs, Preguntas Frecuentes, Taekwondo, Kickboxing, Salta">
+    <meta name="author" content="Nicolas Baez">
+    
+    <title>Preguntas Frecuentes - Impact Fight</title>
+
+    <!-- Vinculación con CSS -->
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <!-- Cabecera principal -->
+    <header role="banner">
+        <div class="header-content">
+            <h1>Preguntas Frecuentes</h1>
+            <p>Resuelve tus dudas sobre nuestros productos, envíos y medios de pago</p>
+        </div>
+    </header>
+
+    <!-- Menú de navegación unificado -->
+    <nav role="navigation" aria-label="Navegación principal">
+        <a href="index.html">Inicio</a>
+        <a href="indumentaria.html">Indumentaria</a>
+        <a href="uniformes.html">Uniformes</a>
+        <a href="accesorios.html">Accesorios</a>
+        <a href="cursos.html">Cursos</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="curriculum.html">Instructor</a>
+        <a href="preguntas.html">FAQs</a>
+    </nav>
+
+    <!-- Contenido Principal -->
+    <main class="container" role="main">
+
+        <!-- Lista de Preguntas Frecuentes -->
+        <div class="card">
+            <h2>¿Cómo realizar tu compra?</h2>
+            <p>Puedes seleccionar los productos desde nuestro catálogo y contactarnos directamente para coordinar el talle y la entrega.</p>
+        </div>
+
+        <div class="card">
+            <h2>¿Cuáles son las formas de pago?</h2>
+            <p>Aceptamos transferencias bancarias, efectivo y pagos mediante Mercado Pago.</p>
+        </div>
+
+        <div class="card">
+            <h2>¿Hacen envíos a todo el país?</h2>
+            <p>Sí, realizamos envíos a través de correo y encomiendas. En Salta Capital coordinamos puntos de encuentro o entregas directas.</p>
+        </div>
+
+        <!-- Sección del Formulario de Preguntas Directas -->
+        <div class="card" style="margin-top: 30px;">
+            <h2 style="text-align: center; color: #d32f2f;">¿Tienes otra duda más?</h2>
+            <p style="text-align: center; margin-bottom: 20px;">Escríbela aquí abajo y te responderemos a la brevedad:</p>
+
+            <form class="form-contacto" action="#" method="POST">
+                <div style="margin-bottom: 15px;">
+                    <label for="nombre" style="display: block; font-weight: bold; margin-bottom: 5px;">Tu Nombre:</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Ingresa tu nombre" required style="width: 100%; padding: 10px; border-radius: 6px; border: 1px solid #333; background-color: #222; color: #fff;">
+                </div>
+
+                <div style="margin-bottom: 15px;">
+                    <label for="email" style="display: block; font-weight: bold; margin-bottom: 5px;">Tu Correo o Teléfono:</label>
+                    <input type="text" id="email" name="contacto" placeholder="Ej: usuario@email.com o Celular" required style="width: 100%; padding: 10px; border-radius: 6px; border: 1px solid #333; background-color: #222; color: #fff;">
+                </div>
+
+                <div style="margin-bottom: 15px;">
+                    <label for="mensaje" style="display: block; font-weight: bold; margin-bottom: 5px;">Tu Consulta o Pregunta:</label>
+                    <textarea id="mensaje" name="mensaje" rows="4" placeholder="Escribe tu consulta aquí..." required style="width: 100%; padding: 10px; border-radius: 6px; border: 1px solid #333; background-color: #222; color: #fff; resize: vertical;"></textarea>
+                </div>
+
+                <button type="submit" class="btn-comprar" style="width: 100%; border: none; cursor: pointer; font-size: 1rem;">Enviar Pregunta</button>
+            </form>
+        </div>
+
+        <!-- Botón para regresar -->
+        <div class="card" style="text-align: center;">
+            <h3>¿Terminaste de consultar?</h3>
+            <a href="index.html" class="btn-comprar" style="display:inline-block; width:auto; padding:10px 25px; text-decoration:none;">VOLVER AL MENÚ</a>
+        </div>
+
+    </main>
+
+    <!-- Pie de página -->
+    <footer role="contentinfo">
+        <p><strong>NICOLAS BAEZ</strong></p>
+        <p><strong>2026</strong></p>
+    </footer>
+
+    <!-- JavaScript externo -->
+    <script src="main.js"></script>
+</body>
+</html>
